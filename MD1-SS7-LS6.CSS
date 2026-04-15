@@ -1,0 +1,88 @@
+/* RESET CƠ BẢN */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN LAYOUT */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Cột trái lớn – cột phải nhỏ */
+  gap: 30px;
+}
+
+/* BÀI VIẾT NỔI BẬT */
+.featured {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.featured h2 {
+  margin-bottom: 15px;
+}
+
+.featured a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.featured a:hover {
+  text-decoration: underline;
+}
+
+/* CÁC BÀI VIẾT KHÁC */
+.other-posts {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.other-posts h2 {
+  margin-bottom: 15px;
+}
+
+.other-posts .post {
+  margin-bottom: 15px;
+}
+
+.other-posts .post h3 {
+  margin-bottom: 5px;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
